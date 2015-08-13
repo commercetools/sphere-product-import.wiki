@@ -1,5 +1,4 @@
-## Product Importer
- Accepts a list of products in a valid [JSON Schema](https://github.com/sphereio/sphere-json-schemas/tree/master/schema). Processes them in batches (of default: 30 products).
+Accepts a list of products in a valid [JSON Schema](https://github.com/sphereio/sphere-json-schemas/tree/master/schema). Processes them in batches (of default: 30 products).
  Assumes the following to be existing in the concerned project:
  * `Product Types` with correct names used by the products to be imported
   * All the attributes should be existing with the correct types
