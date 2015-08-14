@@ -65,7 +65,7 @@ Accepts a list of products in a valid [JSON Schema](https://github.com/sphereio/
 #### Sample Products
  A sample JSON which the importer accepts can be found [here](https://github.com/sphereio/sphere-product-import/blob/documentation/samples/sample-products.json).
 All components of Products in the JSON should be in compliance with the [Sphere API docs](http://dev.sphere.io/http-api-projects-products.html).
-Please refer to the official [Sphere API docs](http://dev.sphere.io/http-api-projects-products.html for missing samples in the JSON sample provided above.
+Please refer to the official [Sphere API docs](http://dev.sphere.io/http-api-projects-products.html) for missing samples in the JSON sample provided above.
 
 ### Processing steps
  * Fetches all the existing products by `sku` of their master variant or variants using `productProjections` end point
