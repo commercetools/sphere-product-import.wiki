@@ -17,7 +17,7 @@ Accepts a list of products in a valid [JSON Schema](https://github.com/sphereio/
   
 #### Default configuration
   * The product sync instance is configured to blacklist `price` actions and whitelist rest of the actions. 
-    * This is done to exclude all the price update actions, as for price update the price-import module is used. 
+    * This is done to exclude all the price update actions, as for price update the [price-import](https://github.com/sphereio/sphere-product-import/wiki/Price-Importer) module is used. 
   
 ### Sample Inputs
 
