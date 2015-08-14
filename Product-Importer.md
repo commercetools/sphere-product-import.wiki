@@ -62,6 +62,9 @@ Accepts a list of products in a valid [JSON Schema](https://github.com/sphereio/
   predicate -> the custom query to be used to fetch the entity, eg: in case of product ->
     `"masterVariant(sku=\"attribute_value_to_resolve_by\") or variants(sku=\"attribute_value_to_resolve_by\")"`
 
+#### Sample Products
+ A sample JSON which the importer accepts can be found [here](https://github.com/sphereio/sphere-product-import/blob/documentation/samples/sample-products.json).
+
 ### Processing steps
  * Fetches all the existing products by `sku` of their master variant or variants using `productProjections` end point
  * Checks if the product needs to be updated or created new
