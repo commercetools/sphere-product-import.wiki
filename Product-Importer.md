@@ -63,7 +63,7 @@ Accepts a list of products in a valid [JSON Schema](https://github.com/sphereio/
     `"masterVariant(sku=\"attribute_value_to_resolve_by\") or variants(sku=\"attribute_value_to_resolve_by\")"`
 
 #### Sample Products
- A sample JSON which the importer accepts can be found [here](https://github.com/sphereio/sphere-product-import/blob/documentation/samples/sample-products.json).
+ A sample JSON which the importer accepts can be found [here](https://github.com/sphereio/sphere-product-import/blob/master/samples/sample-products.json).
 All components of Products in the JSON should be in compliance with the [Sphere API docs](http://dev.sphere.io/http-api-projects-products.html).
 Please refer to the official [Sphere API docs](http://dev.sphere.io/http-api-projects-products.html) for missing samples in the JSON sample provided above.
 
