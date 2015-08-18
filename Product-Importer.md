@@ -14,10 +14,7 @@ Accepts a list of products in a valid [JSON Schema](https://github.com/sphereio/
     * user-agent
   * errorDir -> error directory path (absolute), default: `../errors`
   * errorLimit -> maximum number of errors to log, default: 30. If set to 0, logs all errors
-  
-#### Default configuration
-  * The product sync instance is configured to blacklist `price` actions and whitelist rest of the actions. 
-    * This is done to exclude all the price update actions, as for price update the [price-import](https://github.com/sphereio/sphere-product-import/wiki/Price-Importer) module is used. 
+  * blackList -> array of action groups of Product Sync which are to be black listed. 
   
 ### Sample Inputs
 
