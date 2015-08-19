@@ -15,6 +15,15 @@ Accepts a list of products in a valid [JSON Schema](https://github.com/sphereio/
   * errorDir -> error directory path (absolute), default: `../errors`
   * errorLimit -> maximum number of errors to log, default: 30. If set to 0, logs all errors
   * blackList -> array of action groups of Product Sync which are to be black listed. 
+
+#### Sample configuration object for cli:
+
+    {
+      "clientConfig": "sphere-client-credentials-json",
+      "errorDir": "../errors",
+      "errorLimit": 30,
+      "blackList": [ "images", "categories" ]
+    }
   
 ### Sample Inputs
 
