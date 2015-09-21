@@ -68,6 +68,49 @@ Accepts a list of products in a valid [JSON Schema](https://github.com/sphereio/
   predicate -> the custom query to be used to fetch the entity, eg: in case of product ->
     `"masterVariant(sku=\"attribute_value_to_resolve_by\") or variants(sku=\"attribute_value_to_resolve_by\")"`
 
+#### Enum Values
+The enum attributes of a product variant are fetched using the product type definition by the attribute name. If the enum attribute value does not exist as a key of the referenced enum attribute, the product type is updated with the new enum key.
+* In case of enum: 
+  * key -> slugified attribute value
+  * label -> attribute value
+* In case of lenum:
+  * key -> slugified attribute value
+  * label -> 
+    * en -> attribute value
+    * de -> attribute value
+    * fr -> attribute value
+    * it -> attribute value
+    * es -> attribute value
+    
+It handles Enums, Lenums (localized enums), Set of Enums, Set of Lenums. 
+
+Acceptable Enum / Lenum / Set < Enum / Lenum > Attribute Samples:
+    
+      {
+        "name": "enum attribute name",
+        "value": "enum key"
+      }
+      
+Multiple attribute values for a Set < Enum / Lenum > may be specified as individual attributes or also as an array of values:
+
+      {
+        "name": "enum1 attribute name",
+        "value": "enum1 key 1"
+      },
+      {
+        "name": "enum1 attribute name",
+        "value": "enum1 key 2"
+      },
+      
+      {
+        "name": "enum2 attribute name",
+        "value": [
+          "enum2 key 1",
+          "enum2 key 2",
+          "enum2 key 3"
+        ]
+      }
+
 #### Sample Products
  A sample JSON which the importer accepts can be found [here](https://github.com/sphereio/sphere-product-import/blob/master/samples/sample-products.json).
 All components of Products in the JSON should be in compliance with the [SPHERE.IO API docs](http://dev.sphere.io/http-api-projects-products.html).
