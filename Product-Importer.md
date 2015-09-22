@@ -111,6 +111,19 @@ Multiple attribute values for a Set < Enum / Lenum > may be specified as individ
         ]
       }
 
+#### Attribute of Type *Set*
+```javascript
+{
+  "name": "sample_set_text",
+  "value": ["set_text_1"]
+},
+{
+  "name": "sample_set_text_2",
+  "value": ["text_1", "text_2", "text_3"]
+}
+```
+Attributes of type set should have their values as an array even if there is only a single value.
+
 #### Sample Products
  A sample JSON which the importer accepts can be found [here](https://github.com/sphereio/sphere-product-import/blob/master/samples/sample-products.json).
 All components of Products in the JSON should be in compliance with the [SPHERE.IO API docs](http://dev.sphere.io/http-api-projects-products.html).
