@@ -21,6 +21,8 @@ Accepts a list of products in a valid [JSON Schema](https://github.com/sphereio/
     * attributes
     * variants
     * categories
+  * ensureEnums -> When set to `true`, any new enum keys will be added to existing enums. Default: `false`
+  * filterUnknownAttributes -> when set to `true` will ignore any attributes not defined in the product type of the product being imported. Default: `false`
 
 #### Sample configuration object for cli:
 
@@ -28,6 +30,8 @@ Accepts a list of products in a valid [JSON Schema](https://github.com/sphereio/
       "clientConfig": "sphere-client-credentials-json",
       "errorDir": "../errors",
       "errorLimit": 30,
+      "ensureEnums": "true",
+      "filterUnknownAttributes": "true",
       "blackList": [ "images", "categories" ]
     }
   
